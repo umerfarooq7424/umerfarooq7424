@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Umer%20Farooq&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Economic%20%26%20Climate%20Risk%20Analyst%20%7C%20Python%20%7C%20Macro%20Forecasting%20%7C%20Municipal%20Finance&descAlignY=55&descSize=16" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2C5364&center=true&vCenter=true&width=700&lines=Central+Bank+Forecaster+%E2%80%94+Bayesian+VAR+%26+Stress+Testing;Municipal+Credit+%26+Fiscal+Risk+%E2%80%94+564+NJ+Municipalities;Climate+Risk+%E2%80%94+%243B+Exposure+%2C+%244.1B+Revenue+at+Risk;Turning+3.5M%2B+records+into+decision-ready+analysis)](https://github.com/umerfarooq7424)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2C5364&center=true&vCenter=true&width=700&lines=Central+Bank+Forecaster+%E2%80%94+Bayesian+VAR+%26+Stress+Testing;Municipal+Credit+%26+Fiscal+Risk+%E2%80%94+564+NJ+Municipalities;Climate+Risk+%E2%80%94+%24243B+Exposure+%2C+%244.1B+Revenue+at+Risk;Turning+3.5M%2B+records+into+decision-ready+analysis)](https://github.com/umerfarooq7424)
 
 <p>
   <a href="https://www.linkedin.com/in/umer-farooq-gojra/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -46,16 +46,16 @@
 
 | # | Project | What it proves | Stack |
 |---|---|---|---|
-| 1 | [**US Housing & Demographics Explorer**](https://github.com/umerfarooq7424/Job-Sample-Code) | Interactive Streamlit dashboard — ACS 2017–2021, all 50 states + DC, demographic multipliers by housing type, tenure & value | Python · Streamlit · ACS |
-| 2 | [**Macro Yield Model**](https://github.com/umerfarooq7424/macro-yield-model) | Can macro data forecast the Treasury curve slope? Real-time ALFRED vintage panel, SPF expectations, expanding-window tests vs AR baseline | Python · SQL · FRED/ALFRED |
-| 3 | [**Demographic Multipliers Database**](https://github.com/umerfarooq7424/demographic-multipliers-database) | ACS 2018–2022 multipliers database + MySQL/Python query tools: people, age bands, school children by housing type & value | Python · MySQL · ACS |
-| 4 | [**NJ Fiscal Impact Analysis**](https://github.com/umerfarooq7424/nj-fiscal-impact-analysis) | Price-adjusted break-even / fiscal impact for 38 NJ communities + Camden: municipal & school costs vs property tax revenue | Excel Modelling · Fiscal Analysis |
-| 5 | [**Treasury Rates Monitor**](https://github.com/umerfarooq7424/treasury-rates-monitor) | FRED DGS2/DGS10 monitor with data-quality checks and a weekly client briefing | Python · FRED · QC |
-| 6 | [**FX Exposure Monitor**](https://github.com/umerfarooq7424/fx-exposure-monitor) | FX pipeline: Python normalization → SQLite → SQL analysis → client insight memo | Python · SQL · SQLite |
-| 7 | [**SEC Issuer Screen**](https://github.com/umerfarooq7424/sec-issuer-screen) | 3.9M SEC filing facts scanned; 1,905 manufacturing issuers screened with auditable coverage controls | Python · SEC EDGAR |
-| 8 | [**Demographics — 50-State Dataset**](https://github.com/umerfarooq7424/Demographics) | Household size, school-age & public-school children multipliers for every state | Python · CSV · ACS Microdata |
-| 9 | [**Final ML Project**](https://github.com/umerfarooq7424/final-ml-project) | Full ML pipeline: EDA, Random Forest, ARIMA time series, GridSearchCV tuning & evaluation | Python · scikit-learn · statsmodels |
-| 10 | [**Ragas Studio — RAG Evaluation**](https://github.com/umerfarooq7424/Ragas-Studio) | LLM / RAG experimentation: Mistral-7B-Instruct, prompt & validation techniques | Python · LangChain · RAGAS |
+| 1 | [**Housing Atlas — live multiplier apps**](https://github.com/umerfarooq7424/housing-atlas) | Three live web apps on ACS/PRCS microdata, 50 states + DC + Puerto Rico, two periods (2017–2021, 2020–2024): [state map](https://umerfarooq7424.github.io/housing-atlas/) · [period comparison](https://umerfarooq7424.github.io/housing-atlas-comparison/) · [development scenarios](https://umerfarooq7424.github.io/multiplier-lab/) — residents, school-age & public-school children per development | JavaScript · Python · ACS PUMS |
+| 2 | [**US Housing & Demographics Explorer**](https://github.com/umerfarooq7424/Job-Sample-Code) | Interactive Streamlit dashboard — ACS 2017–2021, all 50 states + DC, demographic multipliers by housing type, tenure & value | Python · Streamlit · ACS |
+| 3 | [**Macro Yield Model**](https://github.com/umerfarooq7424/macro-yield-model) | Can macro data forecast the Treasury curve slope? Real-time ALFRED vintage panel, SPF expectations, expanding-window tests vs AR baseline | Python · SQL · FRED/ALFRED |
+| 4 | [**Pakistan Inflation — BVAR / SVAR / AR**](https://github.com/umerfarooq7424/pakistan-inflation-bvar) | Bayesian VAR vs recursive SVAR vs AR for CPI inflation, Jan 2000–Jun 2025: expanding-window validation, 55-origin backtest, fan charts, structural IRFs — honest result, AR wins short horizons | Python · BVAR · Econometrics |
+| 5 | [**Demographic Multipliers Database**](https://github.com/umerfarooq7424/demographic-multipliers-database) | ACS 2018–2022 multipliers database + MySQL/Python query tools: people, age bands, school children by housing type & value | Python · MySQL · ACS |
+| 6 | [**NJ Fiscal Impact Analysis**](https://github.com/umerfarooq7424/nj-fiscal-impact-analysis) | Price-adjusted break-even / fiscal impact for 38 NJ communities + Camden: municipal & school costs vs property tax revenue | Excel Modelling · Fiscal Analysis |
+| 7 | [**Treasury Rates Monitor**](https://github.com/umerfarooq7424/treasury-rates-monitor) | FRED DGS2/DGS10 monitor with data-quality checks and a weekly client briefing | Python · FRED · QC |
+| 8 | [**FX Exposure Monitor**](https://github.com/umerfarooq7424/fx-exposure-monitor) | FX pipeline: Python normalization → SQLite → SQL analysis → client insight memo | Python · SQL · SQLite |
+| 9 | [**SEC Issuer Screen**](https://github.com/umerfarooq7424/sec-issuer-screen) | 3.9M SEC filing facts scanned; 1,905 manufacturing issuers screened with auditable coverage controls | Python · SEC EDGAR |
+| 10 | [**Demographics — 50-State Dataset**](https://github.com/umerfarooq7424/Demographics) | Household size, school-age & public-school children multipliers for every state | Python · CSV · ACS Microdata |
 
 All data is public (ACS, FRED/ALFRED, SPF, SEC EDGAR, BEA, NIST) or aggregated.
 
@@ -69,6 +69,8 @@ All data is public (ACS, FRED/ALFRED, SPF, SEC EDGAR, BEA, NIST) or aggregated.
 | [**CONTAM Indoor Air Quality**](https://github.com/umerfarooq7424/contam-indoor-air-quality) | NIST CONTAM simulations: gas vs electric cooking, ventilation scenarios — PM2.5 up to 3,500 µg/m³ unventilated | CONTAM · Building Science |
 | [**Applied Multivariate Methods in R**](https://github.com/umerfarooq7424/applied-multivariate-methods-r) | Logistic/GLM, mixed models, multinomial, GEE — graduate statistical computing | R · Statistics |
 | [**Public Informatics Review Papers**](https://github.com/umerfarooq7424/public-informatics-review-papers) | Critical reviews: hybrid ML for housing prices; AI governance in the public sector | Research |
+| [**Final ML Project**](https://github.com/umerfarooq7424/final-ml-project) | Full ML pipeline: EDA, Random Forest, ARIMA time series, GridSearchCV tuning & evaluation | Python · scikit-learn |
+| [**Ragas Studio — RAG Evaluation**](https://github.com/umerfarooq7424/Ragas-Studio) | LLM / RAG experimentation: Mistral-7B-Instruct, prompt & validation techniques | Python · LangChain · RAGAS |
 
 ---
 
